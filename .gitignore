@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+dist/
+client/dist/
+client/dev-dist/
+coverage/
+client/android/app/build/
+client/android/build/
+client/android/.gradle/
+*.keystore
+*.jks
